@@ -29,9 +29,10 @@ Basic [statement][1] used to define the name of the capital city within a provin
 * [Countries][A]
 
 [1]: [SR]-Statements
-[2]: [M]-Trade-Post
-[A]: [SR]-Governments
+[A]: [SR]-Countries
 
 [multi]: # (2)
 [1:scope_array]: # ([CH])
-[2:value_type]: # (province_id)
+[1:value_type]: # ("province_id")
+[2:scope_array]: # ([PH])
+[2:value_type]: # ("string")

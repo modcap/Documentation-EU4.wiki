@@ -1,0 +1,20 @@
+# dip
+
+Basic [statement][1] used to define the diplomatic strength of a ruler or heir at a certain point in history.
+
+#### Valid Scopes
+`COUNTRY:history`
+
+#### Valid Values
+`<integer>` : Range ( 0, 6 )
+
+#### Used By
+* [heir][A]
+* [monarch][B]
+
+[1]: [SR]-Statements
+[A]: [SR-Statement]-heir
+[B]: [SR-Statement]-monarch
+
+[scope_array]: # ([CH])
+[integer_range]: # ([0,6])

@@ -17,4 +17,4 @@ Basic [statement][1] used to define the administrative strength of a ruler or he
 [B]: [SR-Statement]-monarch
 
 [scope_array]: # ([CH])
-[value_array]: # ([0,1,2,3,4,5,6])
+[integer_range]: # ([0,6])

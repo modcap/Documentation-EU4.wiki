@@ -1,6 +1,6 @@
 # boost_income
 
-Basic [statement][1] used to provide a boost to the income of a country with the [government type][A]. Only valid for government types using the [republic][2] government form.
+Basic [statement][1] used to provide a boost to the income of a country with the [government type][A]. Only valid for government types using the [republic][2] [government form][3].
 
 #### Valid Scopes
 `COUNTRY:definition`
@@ -13,6 +13,7 @@ Basic [statement][1] used to provide a boost to the income of a country with the
 
 [1]: [SR]-Statements
 [2]: [SR-Statement]-republic
+[3]: [M]-Government-Forms
 [A]: [SR]-Governments
 
 [scope_array]: # ([CD])

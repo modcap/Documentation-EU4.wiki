@@ -1,0 +1,21 @@
+# dynasty
+
+Basic [statement][1] used to define the [dynasty][2] of an heir or ruler.
+
+#### Valid Scopes
+`COUNTRY:history`
+
+#### Valid Values
+`<string>`
+
+#### Used By
+* [heir][A]
+* [monarch][B]
+
+[1]: [SR]-Statements
+[2]: [M]-Dynasty
+[A]: [SR-Statement]-heir
+[B]: [SR-Statement]-monarch
+
+[scope_array]: # ([CH])
+[string_value]: # (string)
