@@ -1,0 +1,19 @@
+# boost_income
+
+Basic [statement][1] used to provide a boost to the income of a country with the [government type][A]. Only valid for government types using the [republic][2] government form.
+
+#### Valid Scopes
+`COUNTRY:definition`
+
+#### Valid Values
+`yes` or remove the statement
+
+#### Used By
+* [Governments][A]
+
+[1]: [SR]-Statements
+[2]: [SR-Statement]-republic
+[A]: [SR]-Governments
+
+[scope_array]: # ([CD])
+[string_value]: # ("yes")

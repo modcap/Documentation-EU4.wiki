@@ -1,0 +1,21 @@
+# base_manpower
+
+Basic [statement][1] used to define the military [development][2] of a province at a certain point in history.
+
+#### Valid Scopes
+`PROVINCE:history`
+
+#### Valid Values
+`<integer>` : Positive
+
+`Note:` While any positive integer will work, smaller values would be appropriate for the development of provinces.
+
+#### Used By
+* [Countries][A]
+
+[1]: [SR]-Statements
+[2]: [M]-Development
+[A]: [SR]-Countries
+
+[scope_array]: # ([PH])
+[value_type]: # ("positive_integer")

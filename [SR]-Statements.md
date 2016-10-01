@@ -2,7 +2,7 @@
 ## Overview
 $TODO(Verbiage)
 
-Statements take two forms:
+Statements take three forms:
 
 1. **Simple Statements**
 
@@ -12,9 +12,21 @@ Statements take two forms:
   adm = 4
   ```
 
-2. **Complex Statements**
+2. **Array Statements**
 
-  Complex statements accept multiple values using brackets `{ }` containing [statements][2].
+  Array Statements accept multiple values using brackets `{ }` containing space delimited data.
+  ```
+  male_names = {
+    Dan Daniel Dave David "One-eyed Willie"
+    "Laughing Lazlo" Geoffry George
+  }
+  
+  color = { 255 255 255 }
+  ```
+
+3. **Object Statements**
+
+  Object statements accept multiple values using brackets `{ }` containing [statements][2].
   ```
   monarch = {
     name = "David Mitchell"
