@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>mil</sub>
 # mil
 
 Basic [statement][1] used to define the military strength of a ruler or heir at a certain point in history.

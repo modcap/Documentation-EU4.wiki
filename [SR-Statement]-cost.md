@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>controller</sub>
 # controller
 
 Basic [statement][1] used to define the treasury cost of an action.

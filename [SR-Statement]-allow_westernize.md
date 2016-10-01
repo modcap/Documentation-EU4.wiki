@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>allow_westernize</sub>
 # allow_westernize
 
 Basic [statement][1] used to permit countries with the [government type][A] to [westernize][2].

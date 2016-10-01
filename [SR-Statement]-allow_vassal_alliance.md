@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>allow_vassal_alliance</sub>
 # allow_vassal_alliance
 
 Basic [statement][1] used to permit the [vassalized subjects][2] of countries with the [government type][A] to form [alliances][3] with other countries.

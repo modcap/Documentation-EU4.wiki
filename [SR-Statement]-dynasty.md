@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>dynasty</sub>
 # dynasty
 
 Basic [statement][1] used to define the [dynasty][2] of an heir or ruler.

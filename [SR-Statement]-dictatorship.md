@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>dictatorship</sub>
 # dictatorship
 
 Basic [statement][1] used to define a [government type][A] uses the dictatorship [government form][2], wherein rulers are elected but rule until death.

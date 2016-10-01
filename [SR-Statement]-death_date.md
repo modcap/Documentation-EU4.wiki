@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>death_date</sub>
 # death_date
 
 Basic [statement][1] used to define the date of death of a ruler or heir.

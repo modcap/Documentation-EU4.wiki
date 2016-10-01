@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>DATEOBJECT</sub>
 # DATEOBJECT
 
 Complex [statement][1] used to define a moment in an entities history.

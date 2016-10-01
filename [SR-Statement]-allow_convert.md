@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>allow_convert</sub>
 # allow_convert
 
 Basic [statement][1] used to define whether a country with the [government type][A] can change to another government type through standard game mechanics. Government types that do not allow convert, can still change government type via [events][2] or [decisions][3].

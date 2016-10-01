@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>capital</sub>
 # capital
 
 Used in multiple contexts.

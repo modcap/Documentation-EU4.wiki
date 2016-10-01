@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>duration</sub>
 # duration
 
 Basic [statement][1] used to define the number of years between election for a [government type][A]. Only valid for government types using the [republic][2] [government form][3].

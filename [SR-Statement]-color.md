@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>color</sub>
 # claim
 
 Array [statement][1] used to define a color using integers representing the value in each 8-bit color channel (Red/Green/Blue).

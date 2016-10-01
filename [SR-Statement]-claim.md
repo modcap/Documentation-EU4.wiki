@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>claim</sub>
 # claim
 
 Basic [statement][1] used to define the [legitimacy][2] of an heir or ruler.

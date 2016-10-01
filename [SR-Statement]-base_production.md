@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>base_production</sub>
 # base_production
 
 Basic [statement][1] used to define the diplomatic [development][2] of a province at a certain point in history.

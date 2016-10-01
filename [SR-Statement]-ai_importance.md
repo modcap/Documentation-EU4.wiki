@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>ai_importance</sub>
 # ai_importance
 
 Basic [statement][1] used to define the importance that the AI will put on taking a [decision][2].

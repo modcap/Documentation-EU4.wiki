@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>dip</sub>
 # dip
 
 Basic [statement][1] used to define the diplomatic strength of a ruler or heir at a certain point in history.

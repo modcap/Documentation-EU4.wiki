@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>base_tax</sub>
 # base_tax
 
 Basic [statement][1] used to define the administrative [development][2] of a province at a certain point in history.

@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>allow_female_only</sub>
 # allow_female_only
 
 Basic [statement][1] used to restrict the gender of an [advisor type][A] to be exclusively female.

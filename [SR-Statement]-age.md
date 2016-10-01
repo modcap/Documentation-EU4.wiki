@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>age</sub>
 # age
 
 Basic [statement][1] used to define the age of an heir or ruler at a certain point in history. Can optionally use [birth_date][2] instead.

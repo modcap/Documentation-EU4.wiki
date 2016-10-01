@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>culture</sub>
 # culture
 
 Basic [statement][1] used to define the predominant culture in a province.

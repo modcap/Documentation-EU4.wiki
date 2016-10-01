@@ -1,3 +1,4 @@
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>dynasty_names</sub>
 # dynasty_names
 
 Array [statement][1] used to define the names of the country's dynasties.
