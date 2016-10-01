@@ -1,20 +1,20 @@
 **Guides**:
 [Advisors] ●
-[Buildings] <small>●</small>
-[Church Aspects] <small>●</small>
-[Countries] <small>●</small>
-[Cultures] <small>●</small>
-[Decisions] <small>●</small>
-[Disasters] <small>●</small>
-[Governments] <small>●</small>
-[Idea Groups] <small>●</small>
+[Buildings] ●
+[Church Aspects] ●
+[Countries] ●
+[Cultures] ●
+[Decisions] ●
+[Disasters] ●
+[Governments] ●
+[Idea Groups] ●
 
-[Advisors]: []
-[Buildings]: []
-[Church Aspects]: []
-[Countries]: []
-[Cultures]: []
-[Decisions]: []
-[Disasters]: []
-[Governments]: []
-[Idea Groups]: []
+[Advisors]: [G]-Advisors
+[Buildings]: [G]-Buildings
+[Church Aspects]: [G]-Church-Aspects
+[Countries]: [G]-Countries
+[Cultures]: [G]-Cultures
+[Decisions]: [G]-Decisions
+[Disasters]: [G]-Disasters
+[Governments]: [G]-Governments
+[Idea Groups]: [G]-Idea-Groups
