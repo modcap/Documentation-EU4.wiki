@@ -15,7 +15,7 @@ Object [statement][1] used to define the available ranks and associated modifier
 
 #### Components
 
-This Object statement is a bit of an oddity, it doesn't use defined statements within it's body, instead it uses an integer as [Scope Function][2] which sets the subscope to `{:modifier}`.
+This Object statement is a bit of an oddity, it doesn't use defined statements within it's body, instead it uses an integer as a [Scope Function][2] which sets the subscope to `{:modifier}`.
 
 ###### Structure
 ```
@@ -44,7 +44,7 @@ rank = {
 Object [statement][1] used to define the name of the [government type][A] for each government rank.
 
 #### Valid Scopes
-`COUNTRY:origin`
+`GNAMES:definition`
 
 #### Components
 
@@ -70,5 +70,5 @@ rank = {
 [multi]: # (2)
 [1:scope_array]: # ([COOR])
 [1:value_type]: # ("object_statement")
-[2:scope_array]: # ([COOR])
+[2:scope_array]: # ([GNDE])
 [2:value_type]: # ("object_statement")

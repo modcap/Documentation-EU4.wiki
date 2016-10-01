@@ -39,16 +39,16 @@ Object [statement][1] used to define a country's heir at a certain moment in his
 * [Countries][A]
 
 [1]: [SR]-Statements
-[2]: [SR-Statements]-adm
-[3]: [SR-Statements]-age
-[4]: [SR-Statements]-birth_date
-[5]: [SR-Statements]-claim
-[6]: [SR-Statements]-death_date
-[7]: [SR-Statements]-dip
-[8]: [SR-Statements]-dynasty
-[9]: [SR-Statements]-female
-[10]: [SR-Statements]-mil
-[11]: [SR-Statements]-name
+[2]: [SR-Statement]-adm
+[3]: [SR-Statement]-age
+[4]: [SR-Statement]-birth_date
+[5]: [SR-Statement]-claim
+[6]: [SR-Statement]-death_date
+[7]: [SR-Statement]-dip
+[8]: [SR-Statement]-dynasty
+[9]: [SR-Statement]-female
+[10]: [SR-Statement]-mil
+[11]: [SR-Statement]-name
 [A]: [G]-Countries
 
 [scope_array]: # ([COHI])

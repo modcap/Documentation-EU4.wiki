@@ -16,4 +16,4 @@ Basic [statement][1] used to define that a country or technology group discovere
 [A]: [G]-Countries
 
 [scope_array]: # ([PRHI])
-[value_type]: # ("country_tag"|"techgroup_id")
+[value_type]: # ("country_tag"|"tech_group_id")
