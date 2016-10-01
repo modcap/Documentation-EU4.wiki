@@ -1,10 +1,10 @@
-<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>controller</sub>
-# controller
+<sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>cost</sub>
+# cost
 
 Basic [statement][1] used to define the treasury cost of an action.
 
 #### Valid Scopes
-`PROVINCE:definition`
+`BUILDING:definition`
 
 #### Valid Values
 `<integer>` : Positive
@@ -13,7 +13,7 @@ Basic [statement][1] used to define the treasury cost of an action.
 * [Buildings][A]
 
 [1]: [SR]-Statements
-[A]: [SR]-Buildings
+[A]: [G]-Buildings
 
-[scope_array]: # ([PD])
+[scope_array]: # ([BUDE])
 [value_type]: # ("positive_integer")

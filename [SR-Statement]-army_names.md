@@ -4,7 +4,7 @@
 Array [statement][1] used to define the names of the country's armies.
 
 #### Valid Scopes
-`COUNTRY:countrydef`
+`COUNTRY:origin`
 
 #### Valid Values
 `<array>` of strings
@@ -15,7 +15,7 @@ Array [statement][1] used to define the names of the country's armies.
 * [Countries][A]
 
 [1]: [SR]-Statements
-[A]: [SR]-Countries
+[A]: [G]-Countries
 
-[scope_array]: # ([CA])
+[scope_array]: # ([COOR])
 [value_type]: # ("string_array")

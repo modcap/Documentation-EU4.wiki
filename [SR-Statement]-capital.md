@@ -1,11 +1,13 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>capital</sub>
 # capital
 
+<sup>*Disambiguation: Also available as a [trigger][trigger].*</sup>
+
 Used in multiple contexts.
 
 ## Country History
 
-Basic [statement][1] used to define the capital province of a country at a certain point in history.
+Basic [statement][1] used to define the capital province of a country at a certain point in history. To force the country to never move it's capital from this province, use [fixed_capital][2] instead.
 
 #### Valid Scopes
 `COUNTRY:history`
@@ -29,11 +31,13 @@ Basic [statement][1] used to define the name of the capital city within a provin
 #### Used By
 * [Countries][A]
 
+[trigger]: [SR-Trigger]-capital
 [1]: [SR]-Statements
-[A]: [SR]-Countries
+[2]: [SR-Statement]-fixed_capital
+[A]: [G]-Countries
 
 [multi]: # (2)
-[1:scope_array]: # ([CH])
+[1:scope_array]: # ([COHI])
 [1:value_type]: # ("province_id")
-[2:scope_array]: # ([PH])
+[2:scope_array]: # ([PRHI])
 [2:value_type]: # ("string")

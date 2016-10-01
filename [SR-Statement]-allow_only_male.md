@@ -4,7 +4,7 @@
 Basic [statement][1] used to restrict the gender of an [advisor type][A] to be exclusively male.
 
 #### Valid Scopes
-`COUNTRY:advisordef`
+`ADVISOR:definition`
 
 #### Valid Values
 `<boolean>`
@@ -13,7 +13,7 @@ Basic [statement][1] used to restrict the gender of an [advisor type][A] to be e
 * [Advisors][A]
 
 [1]: [SR]-Statements
-[A]: [SR]-Advisors
+[A]: [G]-Advisors
 
-[scope_array]: # ([CA])
+[scope_array]: # ([AD])
 [value_type]: # ("eu4_boolean")

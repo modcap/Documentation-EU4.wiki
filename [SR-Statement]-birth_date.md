@@ -20,5 +20,5 @@ Basic [statement][1] used to define the date of birth of a ruler or heir. Can op
 [A]: [SR-Statement]-heir
 [B]: [SR-Statement]-monarch
 
-[scope_array]: # ([CH])
+[scope_array]: # ([COHI])
 [value_type]: # ("date")

@@ -13,7 +13,7 @@ Basic [statement][1] used to define that a country or technology group discovere
 * [Countries][A]
 
 [1]: [SR]-Statements
-[A]: [SR]-Countries
+[A]: [G]-Countries
 
-[scope_array]: # ([PH])
+[scope_array]: # ([PRHI])
 [value_type]: # ("country_tag"|"techgroup_id")

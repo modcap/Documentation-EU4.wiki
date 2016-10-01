@@ -4,7 +4,7 @@
 Basic [statement][1] used to enable the Orangist/Statist faction system for a [government type][A]. Only valid for government types using the [republic][2] [government form][3].
 
 #### Valid Scopes
-`COUNTRY:definition`
+`GOVERN:definition`
 
 #### Valid Values
 `yes` or remove the statement
@@ -15,7 +15,7 @@ Basic [statement][1] used to enable the Orangist/Statist faction system for a [g
 [1]: [SR]-Statements
 [2]: [SR-Statement]-republic
 [3]: [M]-Government-Forms
-[A]: [SR]-Governments
+[A]: [G]-Governments
 
-[scope_array]: # ([CD])
+[scope_array]: # ([GODE])
 [string_value]: # ("yes")

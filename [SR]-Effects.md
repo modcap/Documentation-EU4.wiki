@@ -1,20 +1,21 @@
+<sub>[Script Reference](Script Reference)>Effects</sub>
 # Effects
 ## Overview
 $TODO(Verbiage)
 
 Effects take two forms:
 
-1. **Simple Effects**
+1. **Basic Effects**
 
-  Simple effects accept a single value.
+  Basic effects accept a single value.
 
   ```
   set_country_flag = my_country_flag
   ```
 
-2. **Complex Effects**
+2. **Object Effects**
 
-  Complex effects accept multiple values using brackets `{ }` containing [statements][2].
+  Object effects accept multiple values using brackets `{ }` containing [statements][2].
   ```
   add_country_modifier = {
     name = my_country_modifier

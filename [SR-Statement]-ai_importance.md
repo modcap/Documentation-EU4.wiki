@@ -18,8 +18,8 @@ Basic [statement][1] used to define the importance that the AI will put on takin
 [1] [EU4 Wiki][Ref1]
 
 [1]: [SR]-Statements
-[2]: [SR]-Decisions
+[2]: [G]-Decisions
 [Ref1]: http://www.eu4wiki.com/Decision_modding#AI_importance
 
-[scope_array]: # ([CD])
+[scope_array]: # ([CODE])
 [value_type]: # ("positive_integer")

@@ -4,7 +4,7 @@
 Basic [statement][1] used to define the diplomatic strength of a ruler or heir at a certain point in history.
 
 #### Valid Scopes
-`COUNTRY:history`
+`RULER:definition`
 
 #### Valid Values
 `<integer>` : Range ( 0, 6 )
@@ -17,5 +17,5 @@ Basic [statement][1] used to define the diplomatic strength of a ruler or heir a
 [A]: [SR-Statement]-heir
 [B]: [SR-Statement]-monarch
 
-[scope_array]: # ([CH])
+[scope_array]: # ([RUDE])
 [integer_range]: # ([0,6])

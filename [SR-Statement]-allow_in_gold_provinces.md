@@ -4,7 +4,7 @@
 Basic [statement][1] used to define whether a [building][A] can be constructed in a province where "Gold" is the [trade good][2].
 
 #### Valid Scopes
-`PROVINCE:definition`
+`BUILDING:definition`
 
 #### Valid Values
 `<boolean>`
@@ -14,7 +14,7 @@ Basic [statement][1] used to define whether a [building][A] can be constructed i
 
 [1]: [SR]-Statements
 [2]: [SR]-Trade-Goods
-[A]: [SR]-Buildings
+[A]: [G]-Buildings
 
-[scope_array]: # ([PD])
+[scope_array]: # ([BUDE])
 [value_type]: # ("eu4_boolean")

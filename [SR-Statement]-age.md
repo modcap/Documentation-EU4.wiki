@@ -4,7 +4,7 @@
 Basic [statement][1] used to define the age of an heir or ruler at a certain point in history. Can optionally use [birth_date][2] instead.
 
 #### Valid Scopes
-`COUNTRY:history`
+`RULER:definition`
 
 #### Valid Values
 `<integer>` : Positive
@@ -20,5 +20,5 @@ Basic [statement][1] used to define the age of an heir or ruler at a certain poi
 [A]: [SR-Statement]-heir
 [B]: [SR-Statement]-monarch
 
-[scope_array]: # ([CH])
+[scope_array]: # ([RUDE])
 [value_type]: # ("positive_integer")

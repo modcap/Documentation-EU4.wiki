@@ -4,7 +4,7 @@
 Basic [statement][1] used to permit the [vassalized subjects][2] of countries with the [government type][A] to declare war on other countries.
 
 #### Valid Scopes
-`COUNTRY:definition`
+`GOVERN:definition`
 
 #### Valid Values
 `<boolean>`
@@ -14,7 +14,7 @@ Basic [statement][1] used to permit the [vassalized subjects][2] of countries wi
 
 [1]: [SR]-Statements
 [2]: [M]-vassal
-[A]: [SR]-Governments
+[A]: [G]-Governments
 
-[scope_array]: # ([CD])
+[scope_array]: # ([GODE])
 [value_type]: # ("eu4_boolean")

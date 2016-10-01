@@ -12,10 +12,10 @@ The following statements cannot be used with this statement:
 * [monastic][7]
 
 #### Valid Scopes
-`PROVINCE:history`
+`GOVERNMENT:definition`
 
 #### Valid Values
-`<string>` - Defined Culture ID
+`yes` or remove statement
 
 #### Used By
 * [Governments][A]
@@ -27,7 +27,7 @@ The following statements cannot be used with this statement:
 [5]: [SR-Statement]-religion
 [6]: [SR-Statement]-papacy
 [7]: [SR-Statement]-monastic
-[A]: [SR]-Governments
+[A]: [G]-Governments
 
-[scope_array]: # ([PH])
-[value_type]: # ("culture_id")
+[scope_array]: # ([GODE])
+[string_value]: # ("yes")

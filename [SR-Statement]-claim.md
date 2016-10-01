@@ -4,7 +4,7 @@
 Basic [statement][1] used to define the [legitimacy][2] of an heir or ruler.
 
 #### Valid Scopes
-`COUNTRY:history`
+`RULER:definition`
 
 #### Valid Values
 `<integer>` : Range ( 0, 100 )
@@ -18,5 +18,5 @@ Basic [statement][1] used to define the [legitimacy][2] of an heir or ruler.
 [A]: [SR-Statement]-heir
 [B]: [SR-Statement]-monarch
 
-[scope_array]: # ([CH])
+[scope_array]: # ([RUDE])
 [integer_range]: # ([0,100])

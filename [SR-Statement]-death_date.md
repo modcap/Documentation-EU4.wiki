@@ -4,7 +4,7 @@
 Basic [statement][1] used to define the date of death of a ruler or heir.
 
 #### Valid Scopes
-`COUNTRY:history`
+`RULER:definition`
 
 #### Valid Values
 `<date>` - format `YYYY.M.D`
@@ -20,5 +20,5 @@ Basic [statement][1] used to define the date of death of a ruler or heir.
 [A]: [SR-Statement]-heir
 [B]: [SR-Statement]-monarch
 
-[scope_array]: # ([CH])
+[scope_array]: # ([RUDE])
 [value_type]: # ("date")

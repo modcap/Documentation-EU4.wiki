@@ -4,7 +4,7 @@
 Basic [statement][1] used to define whether a country with the [government type][A] can [migrate][2] to a neighboring empty province. Only government types with the [tribal][3] statement can use this statement.
 
 #### Valid Scopes
-`COUNTRY:definition`
+`GOVERN:definition`
 
 #### Valid Values
 `<boolean>`
@@ -15,7 +15,7 @@ Basic [statement][1] used to define whether a country with the [government type]
 [1]: [SR]-Statements
 [2]: [M]-Migration
 [3]: [SR-Statement]-tribal
-[A]: [SR]-Buildings
+[A]: [G]-Buildings
 
-[scope_array]: # ([CD])
+[scope_array]: # ([GODE])
 [value_type]: # ("eu4_boolean")

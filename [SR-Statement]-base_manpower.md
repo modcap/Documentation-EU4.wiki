@@ -16,7 +16,7 @@ Basic [statement][1] used to define the military [development][2] of a province 
 
 [1]: [SR]-Statements
 [2]: [M]-Development
-[A]: [SR]-Countries
+[A]: [G]-Countries
 
-[scope_array]: # ([PH])
+[scope_array]: # ([PRHI])
 [value_type]: # ("positive_integer")

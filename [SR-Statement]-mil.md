@@ -17,5 +17,5 @@ Basic [statement][1] used to define the military strength of a ruler or heir at 
 [A]: [SR-Statement]-heir
 [B]: [SR-Statement]-monarch
 
-[scope_array]: # ([CH])
+[scope_array]: # ([COHI])
 [integer_range]: # ([0,6])

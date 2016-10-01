@@ -4,7 +4,7 @@
 Array [statement][1] used to define a color using integers representing the value in each 8-bit color channel (Red/Green/Blue).
 
 #### Valid Scopes
-`COUNTRY:countrydef`
+`COUNTRY:origin`
 `COUNTRY:history`
 
 #### Valid Values
@@ -15,8 +15,8 @@ Array [statement][1] used to define a color using integers representing the valu
 * [Governments][B]
 
 [1]: [SR]-Statements
-[A]: [SR]-Countries
-[B]: [SR]-Governments
+[A]: [G]-Countries
+[B]: [G]-Governments
 
-[scope_array]: # ([CC,CH])
+[scope_array]: # ([COOR,COHI])
 [value_type]: # ("integer_array")

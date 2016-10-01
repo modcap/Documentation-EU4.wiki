@@ -4,7 +4,7 @@
 Basic [statement][1] used to permit countries with the [government type][A] to [westernize][2].
 
 #### Valid Scopes
-`COUNTRY:definition`
+`GOVERN:definition`
 
 #### Valid Values
 `<boolean>`
@@ -13,8 +13,8 @@ Basic [statement][1] used to permit countries with the [government type][A] to [
 * [Governments][A]
 
 [1]: [SR]-Statements
-[2]: [M]-westernize
-[A]: [SR]-Governments
+[2]: [M]-Westernize
+[A]: [G]-Governments
 
-[scope_array]: # ([CD])
+[scope_array]: # ([GODE])
 [value_type]: # ("eu4_boolean")

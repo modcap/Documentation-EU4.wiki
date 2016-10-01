@@ -4,7 +4,7 @@
 Basic [statement][1] used to provide a country with the [government type][A] the ability to create [trade posts][2] in provinces.
 
 #### Valid Scopes
-`COUNTRY:definition`
+`GOVERN:definition`
 
 #### Valid Values
 `yes` or remove the statement
@@ -14,7 +14,7 @@ Basic [statement][1] used to provide a country with the [government type][A] the
 
 [1]: [SR]-Statements
 [2]: [M]-Trade-Post
-[A]: [SR]-Governments
+[A]: [G]-Governments
 
-[scope_array]: # ([CD])
+[scope_array]: # ([GODE])
 [string_value]: # ("yes")
