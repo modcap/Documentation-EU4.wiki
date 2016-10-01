@@ -1,5 +1,5 @@
 **Guides**:
-[Advisors] <small>●</small>
+[Advisors] ●
 [Buildings] <small>●</small>
 [Church Aspects] <small>●</small>
 [Countries] <small>●</small>
