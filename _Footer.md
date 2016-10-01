@@ -4,7 +4,7 @@
 [Church Aspects] <small>●</small>
 [Countries] <small>●</small>
 [Cultures] <small>●</small>
-[Decisions]</br>
+[Decisions] <small>●</small>
 [Disasters] <small>●</small>
 [Governments] <small>●</small>
 [Idea Groups] <small>●</small>

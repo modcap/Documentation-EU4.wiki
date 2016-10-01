@@ -1,10 +1,14 @@
-#### [Script Reference][1]
-[Effects]</br>
-[Functions]</br>
-[Statements]</br>
-[Triggers]</br>
+#### [Home][0]
+#### [Guides][1]
+#### [Script Reference][2]
+###### [Effects]
+###### [Functions]
+###### [Statements]
+###### [Triggers]
 
+[0]: []
 [1]: []
+[2]: []
 [Effects]: []
 [Functions]: []
 [Statements]: []
