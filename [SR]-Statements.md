@@ -5,9 +5,9 @@ $TODO(Verbiage)
 
 Statements take three forms:
 
-1. **Simple Statements**
+1. **Basic Statements**
 
-  Simple statements accept a single value.
+  Basic statements accept a single value.
 
   ```
   adm = 4
@@ -27,7 +27,7 @@ Statements take three forms:
 
 3. **Object Statements**
 
-  Object statements accept multiple values using brackets `{ }` containing [statements][2].
+  Object statements accept multiple values using brackets `{ }` containing statements.
   ```
   monarch = {
     name = "David Mitchell"

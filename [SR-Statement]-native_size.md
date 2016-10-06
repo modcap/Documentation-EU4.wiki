@@ -18,5 +18,6 @@ Basic [statement][1] used to define the size of a native population in the provi
 [A]: [G]-Countries
 
 [trigger]: [SR-Trigger]-native_size
+
 [scope_array]: # ([PRHI])
 [integer_range]: # ([0,90])

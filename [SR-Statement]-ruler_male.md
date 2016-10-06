@@ -1,7 +1,7 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>ruler_male</sub>
 # ruler_male
 
-Object [statement][1] used to define the masculine ruler titles for the [government type][A].
+Object [statement][1] used to define the masculine ruler titles for the [government type][A] at each Government Rank.
 
 #### Valid Scopes
 `GNAMES:definition`
@@ -12,19 +12,19 @@ This Object statement is a bit of an oddity, it doesn't use defined statements w
 
 ###### Structure
 ```
-<--{COUNTRY:origin}-->
+<--{GNAMES:definition}-->
 ruler_male = {
-  1 = unique_duchy_male_title
-  2 = unique_kingdom_male_title
-  3 = unique_empire_male_title
+  1 = unique_duke_title
+  2 = unique_king_title
+  3 = unique_emperor_title
 }
 ```
 
 #### Used By
-* [Governments][A]
+* [Government Names][A]
 
 [1]: [SR]-Statements
-[A]: [G]-Governments
+[A]: [SR-Overview]-Government-Name
 
 [1:scope_array]: # ([GNDE])
 [1:value_type]: # ("object_statement")

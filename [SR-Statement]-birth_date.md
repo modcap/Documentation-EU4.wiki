@@ -1,7 +1,7 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>birth_date</sub>
 # birth_date
 
-Basic [statement][1] used to define the date of birth of a ruler or heir. Can optionally use [age][2] instead.
+Basic [statement][1] used to define the date of birth of an heir or ruler. Can optionally use [age][2] instead.
 
 #### Valid Scopes
 `COUNTRY:history`

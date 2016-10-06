@@ -7,7 +7,7 @@ Basic [statement][1] used to define whether a [building][A] can be constructed i
 `BUILDING:definition`
 
 #### Valid Values
-`<boolean>`
+`no` or remove statement
 
 #### Used By
 * [Buildings][A]
@@ -17,4 +17,4 @@ Basic [statement][1] used to define whether a [building][A] can be constructed i
 [A]: [G]-Buildings
 
 [scope_array]: # ([BUDE])
-[value_type]: # ("eu4_boolean")
+[string_value]: # ("no")

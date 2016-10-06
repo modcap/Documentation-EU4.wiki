@@ -3,7 +3,7 @@
 
 Used in multiple contexts.
 
-## Government Definition
+## Government Type Definition
 
 Object [statement][1] used to define the available ranks and associated modifiers applied for the [government type][A]. Governments types have three ranks:
 1. Duchy
@@ -11,15 +11,15 @@ Object [statement][1] used to define the available ranks and associated modifier
 3. Empire
 
 #### Valid Scopes
-`COUNTRY:origin`
+`GOVERN:definition`
 
 #### Components
 
-This Object statement is a bit of an oddity, it doesn't use defined statements within it's body, instead it uses an integer as a [Scope Function][2] which sets the subscope to `{:modifier}`.
+This Object statement is a bit of an oddity, it doesn't use defined statements within it's body, instead it uses an integer as a [Scope Function][2] which sets the subscope to `{GOVERN:modifier}` which is in the `{COUNTRY}` superscope.
 
 ###### Structure
 ```
-<--{COUNTRY:origin}-->
+<--{GOVERN:definition}-->
 rank = {
   1 = {
     <--{PREV:modifier}-->
@@ -37,22 +37,22 @@ rank = {
 ```
 
 #### Used By
-* [Governments][A]
+* [Government Types][A]
 
 ## Government Names Definition
 
-Object [statement][1] used to define the name of the [government type][A] for each government rank.
+Object [statement][1] used to define the name of the [government type][A] for each [government rank][3].
 
 #### Valid Scopes
 `GNAMES:definition`
 
 #### Components
 
-This Object statement is a bit of an oddity, it doesn't use defined statements within it's body, instead it uses an integer as the statement and an unique ID as the value.
+This Object statement is a bit of an oddity, it doesn't use defined statements within it's body, instead it uses an integer as the statement and a unique ID as the value.
 
 ###### Structure
 ```
-<--{COUNTRY:origin}-->
+<--{GNAMES:definition}-->
 rank = {
   1 = unique_duchy_name
   2 = unique_kingdom_name
@@ -61,14 +61,16 @@ rank = {
 ```
 
 #### Used By
-* [Governments][A]
+* [Government Names][B]
 
 [1]: [SR]-Statements
 [2]: [SR-Functions]-Scope-Functions
-[A]: [G]-Governments
+[3]: [M]-Government-Rank
+[A]: [SR-Overview]-Government-Type
+[B]: [SR-Overview]-Government-Name
 
 [multi]: # (2)
-[1:scope_array]: # ([COOR])
+[1:scope_array]: # ([GODE])
 [1:value_type]: # ("object_statement")
 [2:scope_array]: # ([GNDE])
 [2:value_type]: # ("object_statement")

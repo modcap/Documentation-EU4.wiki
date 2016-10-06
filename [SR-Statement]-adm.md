@@ -1,7 +1,7 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>adm</sub>
 # adm
 
-Basic [statement][1] used to define the administrative strength of a ruler or heir at a certain point in history.
+Basic [statement][1] used to define the administrative strength of an heir or ruler at a certain point in history.
 
 #### Valid Scopes
 `RULER:definition`

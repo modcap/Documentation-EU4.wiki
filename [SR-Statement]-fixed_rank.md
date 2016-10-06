@@ -1,7 +1,7 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>fixed_rank</sub>
 # fixed_rank
 
-Basic [statement][1] used to define whether a country with the [government type][A] can change to another government rank through standard game mechanics. Government types that have a fixed rank, can still change government rank via [events][2] or [decisions][3].
+Basic [statement][1] used to define whether a country with the [government type][A] can change to anothergovernment rankthrough standard game mechanics. Government types that have a fixed rank, can still changegovernment rankvia [events][2] or [decisions][3].
 
 #### Valid Scopes
 `GOVERN:definition`

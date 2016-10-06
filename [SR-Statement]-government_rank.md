@@ -3,7 +3,7 @@
 
 <sup>*Disambiguation: Also available as a [trigger][trigger].*</sup>
 
-Basic [statement][1] used to define the government rank of the country at a certain point in history.
+Basic [statement][1] used to define thegovernment rankof the country at a certain point in history.
 
 #### Valid Scopes
 `COUNTRY:history`

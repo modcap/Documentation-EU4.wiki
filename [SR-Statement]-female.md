@@ -1,7 +1,7 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>female</sub>
 # female
 
-Basic [statement][1] used to specify the gender of a ruler or heir.
+Basic [statement][1] used to specify the gender of an heir or ruler.
 
 #### Valid Scopes
 `RULER:definition`
