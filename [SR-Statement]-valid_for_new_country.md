@@ -1,7 +1,7 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>valid_for_new_country</sub>
 # valid_for_new_country
-
-Basic [statement][1] used to permit new countries to use the [government type][A].
+___
+Basic [statement] used to permit newly formed countries to use the [government type].
 
 #### Valid Scopes
 `GOVERN:definition`
@@ -10,10 +10,15 @@ Basic [statement][1] used to permit new countries to use the [government type][A
 `<boolean>`
 
 #### Used By
-* [Governments][A]
+* [Government Type]
 
-[1]: [SR]-Statements
-[A]: [G]-Governments
+___
+
+[statement]: [SR]-Statements
+[government type]: [SR-Overview]-Government-Type
+[ai_importance]: [SR-Statement]-ai_importance
+[ai_will_do]: [SR-ScopeFunction]-ai_will_do
+
 
 [scope_array]: # ([GODE])
 [value_type]: # ("eu4_boolean")

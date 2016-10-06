@@ -1,33 +1,35 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>dictatorship</sub>
 # dictatorship
-
-Basic [statement][1] used to define a [government type][A] uses the dictatorship [government form][2], wherein rulers are elected but rule until death.
+___
+Basic [statement] used to define that the [government type] uses the dictatorship [government form], wherein rulers are elected but rule until death.
 
 #### Government Form
 The following statements cannot be used with this statement:
-* [monarchy][3]
-* [republic][4]
-* [religion][5]
-* [papacy][6]
-* [monastic][7]
+* [monarchy]
+* [religion]
+* [republic]
+
+The use of this statement unlocks the use of the following statements:
+* [nomad]
 
 #### Valid Scopes
-`GOVERNMENT:definition`
+`GOVERN:definition`
 
 #### Valid Values
-`yes` or remove statement
+`yes` or omit statement
 
 #### Used By
-* [Governments][A]
+* [Government Type]
 
-[1]: [SR]-Statements
-[2]: [M]-Government-Forms
-[3]: [SR-Statement]-monarchy
-[4]: [SR-Statement]-republic
-[5]: [SR-Statement]-religion
-[6]: [SR-Statement]-papacy
-[7]: [SR-Statement]-monastic
-[A]: [G]-Governments
+___
+
+[government form]: $TODO
+[government type]: [SR-Overview]-Government-Type
+[monarchy]: [SR-Statement]-monarchy
+[nomad]: [SR-Statement]-nomad
+[religion]: [SR-Statement]-religion#government-type-definition
+[republic]: [SR-Statement]-republic
+[statement]: [SR]-Statements
 
 [scope_array]: # ([GODE])
 [string_value]: # ("yes")

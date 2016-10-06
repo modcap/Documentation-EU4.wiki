@@ -1,7 +1,7 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>has_devotion</sub>
 # has_devotion
-
-Basic [statement][1] used to enable devotion system for a [government type][A].
+___
+Basic [statement] used to enable the devotion mechanic for the [government type]. Only valid for government types using the [religion][religion] [government form].
 
 #### Valid Scopes
 `GOVERN:definition`
@@ -10,11 +10,12 @@ Basic [statement][1] used to enable devotion system for a [government type][A].
 `yes` or remove the statement
 
 #### Used By
-* [Governments][A]
-
-[1]: [SR]-Statements
-[2]: [SR-Statement]-republic
-[A]: [G]-Governments
+* [Government Type]
+___
+[government form]: $TODO
+[government type]: [SR-Overview]-Government-Type
+[religion]: [SR-Statement]-religion#government-type-definition
+[statement]: [SR]-Statements
 
 [scope_array]: # ([GODE])
 [string_value]: # ("yes")

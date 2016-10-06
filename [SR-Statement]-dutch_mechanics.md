@@ -1,21 +1,26 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>dutch_mechanics</sub>
 # dutch_mechanics
 
-Basic [statement][1] used to enable the Orangist/Statist faction system for a [government type][A]. Only valid for government types using the [republic][2] [government form][3].
+Basic [statement] used to enable the Orangist/Statist faction system for the [government type]. Only valid for government types using the [republic][republic] [government form].
+
+#### Government Form
+The following statements unlock this statement:
+* [republic]
 
 #### Valid Scopes
 `GOVERN:definition`
 
 #### Valid Values
-`yes` or remove the statement
+`yes` or omit the statement
 
 #### Used By
-* [Governments][A]
+* [Government Type]
+___
 
-[1]: [SR]-Statements
-[2]: [SR-Statement]-republic
-[3]: [M]-Government-Forms
-[A]: [G]-Governments
+[government form]: $TODO
+[government type]: [SR-Overview]-Government-Type
+[republic]: [SR-Statement]-republic
+[statement]: [SR]-Statements
 
 [scope_array]: # ([GODE])
 [string_value]: # ("yes")

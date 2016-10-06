@@ -1,9 +1,9 @@
 [$TODO01]: # ("issues/1 [localisation]")
-<sub>[Script Reference](Script Reference)>[Statements]([SR]-Overviews)>Government Type</sub>
+<sub>[Script Reference](Script Reference)>[Overviews]([SR]-Overviews)>Government Type</sub>
 # Government Type Overview
 
 A government type defines how a ruler comes to power and the framework under which they rule their country.
-
+___
 ## Files
 
 ### Base Game Files
@@ -26,7 +26,7 @@ If you intend to make any changes to the government types included in the base g
 ### Creating New Government Types
 To make one or more new government types for your mod, make one or more new text files to the above directory for mod files. A good practice is to make one file per new government type, and name the file with the [government_id] described in the next section. Doing so will help prevent confusion as your mod grows in size and complexity.
 
-
+___
 ## Structure
 
 ### Declaration
@@ -92,7 +92,6 @@ Use all with `republic = yes`:
 
 | Component | Usage | Value | Note |
 |:--------- |:-----:|:-----:|:---- |
-| [boost_income] | `yes` `no` | - | Merchant Republic income boost |
 | [duration] | `<integer>` | positive | Length of election cycle |
 | [republican_name] | `yes` `no` | - | Use the default republic ruler titles |
 
@@ -102,7 +101,6 @@ Only use with `dictatorship = yes`, `monarchy = yes` or `republic = yes`:
 | Component | Usage | Value | Note |
 |:--------- |:-----:|:-----:|:---- |
 | [nomad] | `yes` | omit if `no` | Government is a Steppe Horde |
-| [tribal] | `yes` | omit if `no` | Government is Tribal |
 
 Only use with `monarchy = yes`:
 
@@ -127,6 +125,7 @@ Only use with `republic = yes`:
 
 | Component | Usage | Value | Note |
 |:--------- |:-----:|:-----:|:---- |
+| [boost_income] | `yes` | - | Merchant Republic income boost |
 | [dutch_mechanics] | `yes` | omit if `no` | Uses the Orangist/Statist Faction Mechanic |
 
 ##### Nation Designer
@@ -178,6 +177,7 @@ Only use if `valid_for_nation_designer = yes`:
 | [min_autonomy] | `0` | Range ( 1, 100 )|  Countries with this government type will have a minimum autonomy in all non-capital provinces |
 | [native_mechanic] | `yes` | omit if `no` | Countries with this government type can must use the Native Mechanics |
 | [rulers_can_be_generals] | `no` | omit if `yes` | Countries with this government type cannot have their rulers lead armies into battle |
+| [tribal] | `yes` | omit if `no` | Tribal government types are grouped in the Tribal section in the Nation Designer |
 
 ### Example
 ```
@@ -254,7 +254,7 @@ sam_nomad_khangate_republic = {
   }
 }
 ```
-
+___
 ## Government Type Localisation
 The text presented in the game's User Interface (UI) can be presented in an unlimited number of languages using the YAML markup language. The base game is translated in four languages:
 

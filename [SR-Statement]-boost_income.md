@@ -1,21 +1,26 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>boost_income</sub>
 # boost_income
+___
+Basic [statement] used to provide a boost to the income of a country with the [government type]. Only valid for government types using the [republic][republic] [government form].
 
-Basic [statement][1] used to provide a boost to the income of a country with the [government type][A]. Only valid for government types using the [republic][2] [government form][3].
+#### Government Form
+The following statements unlock this statement:
+* [republic]
 
 #### Valid Scopes
 `GOVERN:definition`
 
 #### Valid Values
-`yes` or remove the statement
+`yes` or omit the statement
 
 #### Used By
-* [Governments][A]
+* [Government Type]
+___
 
-[1]: [SR]-Statements
-[2]: [SR-Statement]-republic
-[3]: [M]-Government-Forms
-[A]: [G]-Governments
+[statement]: [SR]-Statements
+[republic]: [SR-Statement]-republic
+[government form]: $TODO
+[government type]: [SR-Overview]-Government-Type
 
 [scope_array]: # ([GODE])
 [string_value]: # ("yes")

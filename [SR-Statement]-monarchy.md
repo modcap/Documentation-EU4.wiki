@@ -1,33 +1,38 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>monarchy</sub>
 # monarchy
-
-Basic [statement][1] used to define a [government type][A] uses the monarchy [government form][2], wherein rulers are born as heirs of a dynasty and once in power, rule until death. Heirs too young to rule adopt a regency council until they come of age.
+___
+Basic [statement] used to define that the [government type] uses the monarchy [government form], wherein rulers are born as heirs of a dynasty and once in power, rule until death. Heirs too young to rule adopt a regency council until they come of age.
 
 #### Government Form
 The following statements cannot be used with this statement:
-* [dictatorship][3]
-* [republic][4]
-* [religion][5]
-* [papacy][6]
-* [monastic][7]
+* [dictatorship]
+* [religion]
+* [republic]
+
+The use of this statement unlocks the use of the following statements:
+* [nomad]
+* [is_elected]
 
 #### Valid Scopes
-`GOVERNMENT:definition`
+`GOVERN:definition`
 
 #### Valid Values
-`yes` or remove statement
+`yes` or omit statement
 
 #### Used By
-* [Governments][A]
+* [Government Type]
 
-[1]: [SR]-Statements
-[2]: [M]-Government-Forms
-[3]: [SR-Statement]-dictatorship
-[4]: [SR-Statement]-republic
-[5]: [SR-Statement]-religion
-[6]: [SR-Statement]-papacy
-[7]: [SR-Statement]-monastic
-[A]: [G]-Governments
+___
+
+[government form]: $TODO
+[government type]: [SR-Overview]-Government-Type
+[dictatorship]: [SR-Statement]-dictatorship
+[is_elected]: [SR-Statement]-is_elected
+[nomad]: [SR-Statement]-nomad
+[religion]: [SR-Statement]-religion#government-type-definition
+[republic]: [SR-Statement]-republic
+[statement]: [SR]-Statements
+[tribal]: [SR-Statement]-tribal
 
 [scope_array]: # ([GODE])
 [string_value]: # ("yes")

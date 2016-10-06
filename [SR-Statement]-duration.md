@@ -1,7 +1,11 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>duration</sub>
 # duration
+___
+Basic [statement] used to define the number of years between elections for a the [government type]. Only valid for government types using the [republic][republic] [government form].
 
-Basic [statement][1] used to define the number of years between election for a [government type][A]. Only valid for government types using the [republic][2] [government form][3].
+#### Government Form
+The following statements unlock this statement:
+* [republic]
 
 #### Valid Scopes
 `GOVERN:definition`
@@ -12,12 +16,12 @@ Basic [statement][1] used to define the number of years between election for a [
 `Note:` While any positive integer will work, smaller values would be appropriate for the term of elections in a Republic.
 
 #### Used By
-* [Governments][A]
-
-[1]: [SR]-Statements
-[2]: [SR-Statement]-republic
-[3]: [M]-Government-Forms
-[A]: [G]-Governments
+* [Government Type]
+___
+[statement]: [SR]-Statements
+[republic]: [SR-Statement]-republic
+[government form]: $TODO
+[government type]: [SR-Overview]-Government-Type
 
 [scope_array]: # ([GODE])
 [string_value]: # ("positive_integer")

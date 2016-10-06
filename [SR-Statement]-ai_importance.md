@@ -1,7 +1,7 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>ai_importance</sub>
 # ai_importance
-
-Basic [statement][1] used to define the importance that the AI will put on choosing something.
+___
+Basic [statement] used to specify the amount of importance that the AI will put on choosing to do something.
 
 #### Valid Scopes
 `DECISION:definition`
@@ -11,16 +11,17 @@ Basic [statement][1] used to define the importance that the AI will put on choos
 `<integer>` : Positive
 
 #### Used By
-* [Decisions][A]
-* [Decisions][B]
+* [Decisions]
+* [Government Type]
 
-###### External References
-[1] [EU4 Wiki][Ref1]
+___
 
-[1]: [SR]-Statements
-[A]: [G]-Decisions
-[B]: [G]-Governments
-[Ref1]: http://www.eu4wiki.com/Decision_modding#AI_importance
+[statement]: [SR]-Statements
+[decisions]: [SR-Overview]-Decisions
+[government type]: [SR-Overview]-Government-Type
+[ai_will_do]: [SR-ScopeFunction]-ai_will_do
+[unique_government]: [SR-Statement]-unique_government
+[valid_for_new_country]: [SR-Statement]-valid_for_new_country
 
 [scope_array]: # ([DEDE,GODE])
 [value_type]: # ("positive_integer")

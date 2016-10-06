@@ -1,31 +1,32 @@
 <sub>[Script Reference](Script Reference)>[Statements]([SR]-Statements)>tribal</sub>
 # tribal
-
-Basic [statement][1] used to define a [government type][A] uses the tribal [government form][2], wherein $TODO(finish description).
+___
+Basic [statement] used to define that the [government type] $TODO(verbiage).
 
 #### Government Form
 The following statements cannot be used with this statement:
-* [religion][3]
-* [papacy][4]
-* [monastic][5]
-* [nomad][6]
+* [religion]
+
+The following statements unlock this statement:
+* [dictatorship]
+* [monarchy]
+* [republic]
 
 #### Valid Scopes
-`GOVERNMENT:definition`
+`GOVERN:definition`
 
 #### Valid Values
 `yes` or remove statement
 
 #### Used By
-* [Governments][A]
-
-[1]: [SR]-Statements
-[2]: [M]-Government-Forms
-[3]: [SR-Statement]-religion
-[4]: [SR-Statement]-papacy
-[5]: [SR-Statement]-monastic
-[6]: [SR-Statement]-nomad
-[A]: [G]-Governments
+* [Government Type]
+___
+[government type]: [SR-Overview]-Government-Type
+[religion]: [SR-Statement]-religion#government-type-definition
+[statement]: [SR]-Statements
+[dictatorship]: [SR-Statement]-dictatorship
+[monarchy]: [SR-Statement]-monarchy
+[republic]: [SR-Statement]-republic
 
 [scope_array]: # ([GODE])
 [string_value]: # ("yes")
