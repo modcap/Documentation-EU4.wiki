@@ -32,7 +32,7 @@ To make one or more new government types for your mod, make one or more new text
 ### Declaration
 To define a new government type, a unique [government_id] must be chosen. Each new [government_id] should reflect the government type clearly. A good convention for [government_id]s is to use the *MODPREFIX* for your mod and then describe the government type concisely.
 
-If you are making a fictional nomad republic for the Mongol Hordes and you mod is called **Super Awesome Mod** you would probably use a *MODPREFIX* like `sam`, which would make the [government_id] for this new government type `sam_nomad_khangate_republic`.
+If you are making a fictional nomad republic for the Mongol Hordes and your mod is called **Super Awesome Mod** you would probably use a *MODPREFIX* like `sam`, which would make the [government_id] for this new government type `sam_nomad_khangate_republic`.
 
 In a new text file named:
 ```
@@ -46,7 +46,7 @@ sam_nomad_khangate_republic = {}
 Within the brackets you will use statements and scope functions to specify the details of this government type.
 
 ### Scope
-A government is directly related to a country, and as such it is defined entirely within a `{{COUNTRY}}` superscope. Because it has components that are exclusively used in the definition of government types, the technical scope of a government type definition is a `{GOVERN:definition}` scope where the `GOVERN` inherits the `COUNTRY` superscope and the `:definition` is the subscope. See [Scopes Overview][scopes] for more information.
+A government is directly related to a country, and as such it is defined entirely within a `{{COUNTRY}}` superscope. Since a government type has unique components, the technical scope of a government type definition is `{GOVERN:definition}`; where the `GOVERN` inherits the `COUNTRY` superscope and the `:definition` is the subscope. See [Scopes Overview][scopes] for more information.
 
 ```html
 sam_nomad_khangate_republic = {
@@ -257,10 +257,11 @@ sam_nomad_khangate_republic = {
 
 ## Government Type Localisation
 The text presented in the game's User Interface (UI) can be presented in an unlimited number of languages using the YAML markup language. The base game is translated in four languages:
-1. english
-2. french
-3. spanish
-4. german
+
+1. English
+2. French
+3. Spanish
+4. German
 
 `Note:` The game engine requires YAML files to be saved with a specific encoding: `UTF-8 with BOM`
 
@@ -278,7 +279,7 @@ A good convention for organizing your localisation files is to make one file per
 ![img_localisation-grouping]
 
 ### Government Type Localisation
-Each new government type should have at least one language of localisation defined. There are two required strings for a new government type:
+Each new government type should have at least one language of localisation defined (usually English). There are two required strings for a new government type:
 
 | Purpose | Key | Example Key |
 | ------- | --- | ----------- |
@@ -294,6 +295,8 @@ l_english:
  sam_nomad_khangate_republic: "Khangate Republic"
  sam_nomad_khangate_republic_desc: "In order to prevent a succession war upon the death of the last Borjigin the noble clans of the horde chose to found a republic."
 ```
+### Translation
+If your mod becomes popular, you will probably want to ensure that it is translated into other languages, with the assistance of the EU4 Modding Community.
 
 [img_localisation-grouping]: https://github.com/modcap/Documentation-EU4/blob/master/wiki/images/localisation_grouping.png?raw=true
 
