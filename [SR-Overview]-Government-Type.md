@@ -65,7 +65,7 @@ There are several required and optional components in a government type definiti
 ###### Required
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:- |
+|:--------- |:-----:|:-----:|:---- |
 | [unique_government] | `yes` `no` | - | If unique, countries cannot convert to this government type |
 | [valid_for_new_country] | `yes` `no` | - | If valid, newly formed countries can use this government type |
 
@@ -73,7 +73,7 @@ There are several required and optional components in a government type definiti
 Only use if `unique_government = no` and/or `valid_for_new_country = yes`:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:- |
+|:--------- |:-----:|:-----:|:---- |
 | [ai_importance] | `<integer>` | Range ( 1, 5 ) | How the AI will prioritize converting to this government type |
 | [ai_will_do] | `{ }` | [see link][ai_will_do] | Weights the chances of the AI converting to this government type |
 
@@ -82,7 +82,7 @@ Only use if `unique_government = no` and/or `valid_for_new_country = yes`:
 Exactly one of these must be used:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [dictatorship] | `yes` | omit if `no` | Uses the dictatorship government form |
 | [monarchy] | `yes` | omit if `no` | Uses the monarchy government form |
 | [religion] | `yes` | omit if `no` | Uses the theocracy government form |
@@ -91,7 +91,7 @@ Exactly one of these must be used:
 Use all with `republic = yes`:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [boost_income] | `yes` `no` | - | Merchant Republic income boost |
 | [duration] | `<integer>` | positive | Length of election cycle |
 | [republican_name] | `yes` `no` | - | Use the default republic ruler titles |
@@ -100,53 +100,53 @@ Use all with `republic = yes`:
 Only use with `dictatorship = yes`, `monarchy = yes` or `republic = yes`:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [nomad] | `yes` | omit if `no` | Government is a Steppe Horde |
 | [tribal] | `yes` | omit if `no` | Government is Tribal |
 
 Only use with `monarchy = yes`:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [is_elected] | `yes` | omit if `no` | Elections determine new monarch on ruler death |
 
 Only one, use with `religion = yes`:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [monastic] | `yes` | omit if `no` | Government is a Monastic Order |
 | [papacy] | `yes` | omit if `no` | Government is a Papal Theocracy |
 
 Only use with `religion = yes`:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [has_devotion] | `yes` | omit if `no` | Uses the Devotion Mechanic |
 
 Only use with `republic = yes`:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [dutch_mechanics] | `yes` | omit if `no` | Uses the Orangist/Statist Faction Mechanic |
 
 ##### Nation Designer
 ###### Required
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [valid_for_nation_designer] | `yes` `no` | - | Can be used when creating Custom Nations |
 
 Only use if `valid_for_nation_designer = yes`:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [nation_designer_cost] | `<integer>` | Range ( 0, 50 ) | Nation Designer Points needed to select this government type |
 
 ###### Optional
 Only use if `valid_for_nation_designer = yes`:
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [nation_designer_trigger] | `{ }` | [see link][nation_designer_trigger] | {{COUNTRY}} triggers to unlock government type in Nation Designer |
 
 #### Individual Components
@@ -154,7 +154,7 @@ Only use if `valid_for_nation_designer = yes`:
 ###### Required
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [allow_convert] | `yes` `no` | - | Can convert from this government type using standard game mechanics |
 | [color] | `{ }` | [see link][color] | RGB Value for this government type on Government Map Mode |
 | [max_states] | `<integer>` | positive | Number of bonus States for this government type |
@@ -164,7 +164,7 @@ Only use if `valid_for_nation_designer = yes`:
 ###### Optional
 
 | Component | Usage | Value | Note |
-|:- |:-:|:-:|:-:|
+|:--------- |:-----:|:-----:|:---- |
 | [allow_migration] | `yes` | omit if `no` | While a single province country, can move to neighboring empty province |
 | [allow_vassal_alliance] | `yes` | omit if `no` | Vassalized Subjects can form alliances with other countries |
 | [allow_vassal_war] | `yes` | omit if `no` | Vassalized Subjects can declare war on other countries |
@@ -280,8 +280,8 @@ A good convention for organizing your localisation files is to make one file per
 ### Government Type Localisation
 Each new government type should have at least one language of localisation defined. There are two required strings for a new government type:
 
-| Purpose | Key | Example |
-| - | - | - |
+| Purpose | Key | Example Key |
+| ------- | --- | ----------- |
 | name | government_id | sam_nomad_khangate_republic |
 | description | government_id_desc | sam_nomad_khangate_republic_desc |
 
